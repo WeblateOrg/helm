@@ -25,7 +25,7 @@ $ helm install my-release weblate/weblate
 | Repository | Name | Version |
 |------------|------|---------|
 | https://charts.bitnami.com/bitnami | postgresql | 18.12.16 |
-| https://charts.bitnami.com/bitnami | redis | 28.3.1 |
+| https://charts.bitnami.com/bitnami | redis | 28.3.17 |
 
 ## Values
 
