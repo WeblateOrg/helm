@@ -1,3 +1,7 @@
+## 0.5.51
+
+[FEATURE] Add `extraEnv` and `extraEnvFrom` for environment variables from existing Secrets and ConfigMaps
+
 ## 0.5.39
 
 [FEATURE] Disable Service account token auto-mounting

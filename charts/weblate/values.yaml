@@ -76,6 +76,14 @@ extraConfig: {}
 # extraSecretConfig -- Same as `extraConfig`, but created as secrets. Values will be evaluated as Helm templates
 extraSecretConfig: {}
 
+# extraEnv -- Additional environment variables for the Weblate container, as a list of
+# Kubernetes `EnvVar`, for example to read a single key with `valueFrom.secretKeyRef`
+extraEnv: []
+
+# extraEnvFrom -- Additional sources for the Weblate container's environment, as a list of
+# Kubernetes `EnvFromSource`, such as `secretRef` or `configMapRef`
+extraEnvFrom: []
+
 # initContainers -- List of init containers to add to the pod. Values will be evaluated as Helm templates
 initContainers: []
 # sidecars -- List of additional containers to add to the pod. Values will be evaluated as Helm templates
