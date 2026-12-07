@@ -1,13 +1,12 @@
 ## 1.0.0
 
-> [!WARNING]
-> Redis dependency was replaced with Valkey, this breaks existing installations.
-> Backup Redis data before upgrading and restore to Valkey after upgrade if required.
+### Breaking changes
 
-> [!WARNING]
-> Default database index for in-memory database changed from 1 to 0.
-
-[FEATURE] Replace Bitnami Redis dependency with official Valkey chart.
+- Bundled Redis cache was replaced with Valkey.
+- Cache client and server configurations are now separate, check
+  the new `cache.*` and `valkey.*` settings and adjust your existing values file accordingly.
+- Default database index for cache server changed from 1 to 0, override `cache.db` with 1 to keep old default.
+- Less secure plaintext passwords for cache server in values file no longer an option, use Kubernetes secrets.
 
 ## 0.5.39
 
