@@ -90,14 +90,18 @@ configOverride: ''
 
 # Cache configuration for weblate
 cache:
+  # -- Cache server hostname
   host: ''
+  # -- Cache server port
   port: '6379'
+  # -- Cache server username
   username: ''
-  password: ''
   existingSecret:
+    # -- Secret containing the password for the cache server
     secretName: ''
+    # -- Key in the secret containing the password for the cache server
     passwordKey: ''
-  # -- Logical database index
+  # -- Logical database index on the cache server
   db: 0
 
 serviceAccount:
@@ -337,8 +341,6 @@ valkey:
         permissions: ~* &* +@all
         # -- Password key for the "default" valkey user
         passwordKey: ''
-        # -- Less secure inline password if not using secrets
-        password: ''
   # https://github.com/valkey-io/valkey-helm/tree/valkey-0.12.0/valkey#storage
   dataStorage:
     # -- Enables persistent storage when set to true

@@ -94,16 +94,12 @@ spec:
             - name: REDIS_USERNAME
               value: {{ .Values.cache.username | quote }}
             {{- end }}
-            {{- if or .Values.cache.password (and .Values.cache.existingSecret.secretName .Values.cache.existingSecret.passwordKey) }}
+            {{- if and .Values.cache.existingSecret.secretName .Values.cache.existingSecret.passwordKey }}
             - name: REDIS_PASSWORD
-              {{- if .Values.cache.password }}
-              value: {{ .Values.cache.password | quote }}
-              {{- else }}
               valueFrom:
                 secretKeyRef:
                   name: {{ .Values.cache.existingSecret.secretName }}
                   key: {{ .Values.cache.existingSecret.passwordKey }}
-              {{- end }}
             {{- end }}
             - name: WEBLATE_ADMIN_EMAIL
               value: "{{ .Values.adminEmail }}"

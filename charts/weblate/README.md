@@ -38,13 +38,12 @@ $ helm install my-release weblate/weblate
 | allowedHosts | string | `"*"` | Hosts that are allowed to connect |
 | caCertSecretName | string | `""` | Secret containing a custom CA cert bundle to be mounted. See https://docs.weblate.org/en/latest/admin/install.html?highlight=certificates#using-custom-certificate-authority |
 | caCertSubPath | string | `""` | Name of the CA cert bundle in the secret, e.g. ca-certificates.crt or ca-bundle.crt |
-| cache.db | int | `0` | Logical database index |
-| cache.existingSecret.passwordKey | string | `""` |  |
-| cache.existingSecret.secretName | string | `""` |  |
-| cache.host | string | `""` |  |
-| cache.password | string | `""` |  |
-| cache.port | string | `"6379"` |  |
-| cache.username | string | `""` |  |
+| cache.db | int | `0` | Logical database index on the cache server |
+| cache.existingSecret.passwordKey | string | `""` | Key in the secret containing the password for the cache server |
+| cache.existingSecret.secretName | string | `""` | Secret containing the password for the cache server |
+| cache.host | string | `""` | Cache server hostname |
+| cache.port | string | `"6379"` | Cache server port |
+| cache.username | string | `""` | Cache server username |
 | configOverride | string | `""` | Config override. See https://docs.weblate.org/en/latest/admin/install/docker.html#custom-configuration-files |
 | containerSecurityContext.enabled | bool | `false` |  |
 | debug | string | `"0"` | Enable debugging |
@@ -150,7 +149,6 @@ $ helm install my-release weblate/weblate
 | tolerations | list | `[]` |  |
 | topologySpreadConstraints | list | `[]` |  |
 | updateStrategy | string | `"Recreate"` |  |
-| valkey.auth.aclUsers.default.password | string | `""` | Less secure inline password if not using secrets |
 | valkey.auth.aclUsers.default.passwordKey | string | `""` | Password key for the "default" valkey user |
 | valkey.auth.aclUsers.default.permissions | string | `"~* &* +@all"` | ACL string for the "default" valkey user |
 | valkey.auth.enabled | bool | `false` | Enable auth mechanism when set to true |
