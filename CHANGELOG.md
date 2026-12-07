@@ -1,8 +1,11 @@
 ## 1.0.0
 
-[!WARNING]
-Redis dependency was replaced with Valkey, this breaks existing installations.
-Backup Redis data before upgrading and restore to Valkey after upgrade if required.
+> [!WARNING]
+> Redis dependency was replaced with Valkey, this breaks existing installations.
+> Backup Redis data before upgrading and restore to Valkey after upgrade if required.
+
+> [!WARNING]
+> Default database index for in-memory database changed from 1 to 0.
 
 [FEATURE] Replace Bitnami Redis dependency with official Valkey chart.
 
