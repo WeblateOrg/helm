@@ -6,7 +6,7 @@
 - Cache client and server configurations are now separate, check
   the new `cache.*` and `valkey.*` settings and adjust your existing values file accordingly.
 - Default database index for cache server changed from 1 to 0, override `cache.db` with 1 to keep old default.
-- Less secure plaintext passwords for cache server in values file no longer an option, use Kubernetes secrets.
+- Dedicated plaintext cache-password values were removed; use Kubernetes secrets for the supported authentication configuration.
 
 ## 0.5.39
 
