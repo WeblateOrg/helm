@@ -1,4 +1,4 @@
-## 0.5.48
+## 1.0.0
 
 [!WARNING]
 Redis dependency was replaced with Valkey, this breaks existing installations.
