@@ -88,7 +88,7 @@ externalSecretName: ''
 # configOverride -- Config override. See https://docs.weblate.org/en/latest/admin/install/docker.html#custom-configuration-files
 configOverride: ''
 
-# Redis configuration for weblate
+# Cache configuration for weblate
 cache:
   host: ''
   port: '6379'
