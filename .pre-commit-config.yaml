@@ -39,26 +39,26 @@ repos:
     additional_dependencies:
     - tomli
 - repo: https://github.com/zizmorcore/zizmor-pre-commit
-  rev: v1.32.0
+  rev: v1.33.1
   hooks:
   - id: zizmor
 - repo: https://github.com/mongodb/kingfisher
-  rev: v2.17.0
+  rev: v2.20.0
   hooks:
-  - id: kingfisher-auto
+  - id: kingfisher-auto-files
     env:
-      KINGFISHER_VERSION: v2.17.0
+      KINGFISHER_VERSION: v2.20.0
 - repo: https://github.com/rvben/rumdl-pre-commit
-  rev: v0.3.2
+  rev: v0.3.8
   hooks:
   - id: rumdl
   - id: rumdl-fmt
 - repo: https://github.com/kjanat/actionlint
-  rev: v1.17.0
+  rev: v1.17.1
   hooks:
   - id: actionlint
 exclude: charts/weblate/README.md|charts/weblate/templates/.*\.yaml
 ci:
   autoupdate_schedule: quarterly
   skip:
-  - kingfisher-auto
+  - kingfisher-auto-files
