@@ -1,3 +1,13 @@
+## 1.0.0
+
+### Breaking changes
+
+- Bundled Redis cache was replaced with Valkey.
+- Cache client and server configurations are now separate, check
+  the new `cache.*` and `valkey.*` settings and adjust your existing values file accordingly.
+- Default database index for cache server changed from 1 to 0, override `cache.db` with 1 to keep old default.
+- Dedicated plaintext cache-password values were removed; use Kubernetes secrets for the supported authentication configuration.
+
 ## 0.5.39
 
 [FEATURE] Disable Service account token auto-mounting
