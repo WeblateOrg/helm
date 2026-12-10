@@ -3,6 +3,32 @@ entries:
   weblate:
   - apiVersion: v2
     appVersion: 2026.12.1.0
+    created: "2026-12-10T11:25:15.84356875Z"
+    dependencies:
+    - condition: postgresql.enabled
+      name: postgresql
+      repository: https://charts.bitnami.com/bitnami
+      version: 18.12.16
+    - condition: valkey.enabled
+      name: valkey
+      repository: https://valkey.io/valkey-helm/
+      version: 0.12.0
+    description: Weblate is a free web-based translation management system.
+    digest: 6624d711c3d96c8c55298c3f9b19d1d5be9b3c5d37f19e01938f4708aa9197e5
+    home: https://weblate.org/
+    icon: https://s.weblate.org/cdn/weblate.svg
+    maintainers:
+    - email: patrick@ch.tario.org
+      name: tarioch
+    - email: michal@weblate.org
+      name: nijel
+    name: weblate
+    type: application
+    urls:
+    - https://github.com/WeblateOrg/helm/releases/download/weblate-1.1.0/weblate-1.1.0.tgz
+    version: 1.1.0
+  - apiVersion: v2
+    appVersion: 2026.12.1.0
     created: "2026-12-08T14:44:56.478501524Z"
     dependencies:
     - condition: postgresql.enabled
@@ -2837,4 +2863,4 @@ entries:
     urls:
     - https://github.com/WeblateOrg/weblate-helm/releases/download/weblate-0.1.1/weblate-0.1.1.tgz
     version: 0.1.1
-generated: "2026-12-08T14:44:56.478721425Z"
+generated: "2026-12-10T11:25:15.843881479Z"
