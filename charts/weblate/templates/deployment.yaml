@@ -172,7 +172,10 @@ spec:
               value: |-
                 {{- tpl $value $ | nindent 16 }}
             {{- end }}
-          {{- if (or .Values.extraSecretConfig .Values.externalSecretName) }}
+            {{- with .Values.extraEnv }}
+            {{- toYaml . | nindent 12 }}
+            {{- end }}
+          {{- if (or .Values.extraSecretConfig .Values.externalSecretName .Values.extraEnvFrom) }}
           envFrom:
             {{- if .Values.extraSecretConfig }}
             - secretRef:
@@ -181,6 +184,9 @@ spec:
             {{- if .Values.externalSecretName }}
             - secretRef:
                 name: {{ .Values.externalSecretName }}
+            {{- end }}
+            {{- with .Values.extraEnvFrom }}
+            {{- toYaml . | nindent 12 }}
             {{- end }}
           {{- end }}
           {{- if .Values.livenessProbe }}

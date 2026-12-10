@@ -1,6 +1,6 @@
 # weblate
 
-![Version: 1.0.0](https://img.shields.io/badge/Version-1.0.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2026.12.1.0](https://img.shields.io/badge/AppVersion-2026.12.1.0-informational?style=flat-square)
+![Version: 1.1.0](https://img.shields.io/badge/Version-1.1.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2026.12.1.0](https://img.shields.io/badge/AppVersion-2026.12.1.0-informational?style=flat-square)
 
 Weblate is a free web-based translation management system.
 
@@ -57,6 +57,8 @@ $ helm install my-release weblate/weblate
 | existingSecret | string | `""` | Name of existing secret, Make sure it contains the keys postgresql-user, postgresql-password, email-user, email-password, admin-user, admin-password Also note to set the existingSecret values for the Valkey and Postgresql subcharts |
 | externalSecretName | string | `""` | An external secret, in the same namespace, that will be use to set additional (environment) configs. |
 | extraConfig | object | `{}` | Additional (environment) configs. Values will be evaluated as templates. See https://docs.weblate.org/en/latest/admin/install/docker.html#docker-environment |
+| extraEnv | list | `[]` | Additional environment variables for the Weblate container, as a list of Kubernetes `EnvVar`, for example to read a single key with `valueFrom.secretKeyRef` |
+| extraEnvFrom | list | `[]` | Additional sources for the Weblate container's environment, as a list of Kubernetes `EnvFromSource`, such as `secretRef` or `configMapRef` |
 | extraObjects | list | `[]` |  |
 | extraSecretConfig | object | `{}` | Same as `extraConfig`, but created as secrets. Values will be evaluated as Helm templates |
 | extraVolumeMounts | list | `[]` | Additional volume mounts to be added to the container. Values will be evaluated as templates. Normally used with `extraVolumes` |

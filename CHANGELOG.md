@@ -1,3 +1,7 @@
+## 1.1.0
+
+[FEATURE] Add `extraEnv` and `extraEnvFrom` for environment variables from existing Secrets and ConfigMaps
+
 ## 1.0.0
 
 ### Breaking changes
