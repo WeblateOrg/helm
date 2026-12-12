@@ -6,7 +6,7 @@ replicaCount: 1
 
 image:
   repository: weblate/weblate
-  tag: 2026.12.1.0@sha256:ae7e6735aebfc69509e11b02637b9caf0b39642b6bca3db0722f60b8f3b248cd
+  tag: 2026.12.2.0@sha256:16900ec3e38ca194e097cb68af140a04a40b803b85f81f83db29a6e641d2bf39
   pullPolicy: IfNotPresent
 
 imagePullSecrets: []
