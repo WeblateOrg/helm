@@ -28,10 +28,10 @@ repos:
   hooks:
   - id: yamllint
 - repo: https://github.com/norwoodj/helm-docs
-  rev: v1.14.2
+  rev: v1.15.1
   hooks:
   - id: helm-docs-built
-    language_version: 1.22.1
+    language_version: 1.26.12
 - repo: https://github.com/codespell-project/codespell
   rev: v2.4.3
   hooks:

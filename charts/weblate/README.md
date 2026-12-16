@@ -8,7 +8,7 @@ Weblate is a free web-based translation management system.
 
 ## Maintainers
 
-| Name | Email | Url |
+| Name | Email | URL |
 | ---- | ------ | --- |
 | tarioch | <patrick@ch.tario.org> |  |
 | nijel | <michal@weblate.org> |  |
