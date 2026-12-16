@@ -30,7 +30,7 @@ repos:
 - repo: https://github.com/norwoodj/helm-docs
   rev: v1.15.1
   hooks:
-  - id: helm-docs-built
+  - id: helm-docs-container-github
     language_version: 1.22.1
 - repo: https://github.com/codespell-project/codespell
   rev: v2.4.3
