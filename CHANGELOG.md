@@ -1,3 +1,7 @@
+## 1.1.2
+
+[BUGFIX] Fix the `PodDisruptionBudget` when `podLabels` are set
+
 ## 1.1.0
 
 [FEATURE] Add `extraEnv` and `extraEnvFrom` for environment variables from existing Secrets and ConfigMaps
