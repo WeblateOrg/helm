@@ -1,9 +1,9 @@
 dependencies:
 - name: postgresql
   repository: https://charts.bitnami.com/bitnami
-  version: 18.12.16
+  version: 19.0.0
 - name: valkey
   repository: https://valkey.io/valkey-helm/
   version: 0.12.0
-digest: sha256:562b67fbaab921bb6e84a14bb0a4743b69c8050076337dfa9be88de53a9e3462
-generated: "2026-11-09T11:10:51.790186495+01:00"
+digest: sha256:17d2ad862716a03816cf126d5a6e09d88935b6cac70e0ddfd4caab0e049519f9
+generated: "2027-01-01T13:26:36.14943199Z"
