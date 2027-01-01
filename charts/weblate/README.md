@@ -24,7 +24,7 @@ $ helm install my-release weblate/weblate
 
 | Repository | Name | Version |
 |------------|------|---------|
-| https://charts.bitnami.com/bitnami | postgresql | 18.12.16 |
+| https://charts.bitnami.com/bitnami | postgresql | 19.0.0 |
 | https://valkey.io/valkey-helm/ | valkey | 0.12.0 |
 
 ## Values
